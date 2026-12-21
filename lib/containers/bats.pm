@@ -698,7 +698,7 @@ sub patch_sources {
         $github_org = "distribution";
     } elsif ($package =~ /buildx|cli|compose|docker/) {
         $github_org = "docker";
-    } elsif ($package =~ /moby/) {
+    } elsif ($package =~ /moby|buildkit/) {
         $github_org = "moby";
     } elsif ($package =~ /containerd/) {
         $github_org = "containerd";

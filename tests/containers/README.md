@@ -6,6 +6,7 @@ In addition to the [BATS](bats/) tests we currently have tests for:
 | project | tests |
 | --- | --- |
 | [bubblewrap](bubblewrap.pm) | https://github.com/containers/bubblewrap/tree/main/tests |
+| [buildkit](buildkit.pm) | https://github.com/moby/buildkit/tree/master/client |
 | [containerd](containerd.pm) | https://github.com/docker/cli/tree/main/integration |
 | [docker-buildx](docker_buildx.pm) | https://github.com/docker/cli/tree/master/tests |
 | [docker-cli](docker_cli.pm) | https://github.com/docker/cli/tree/master/e2e |
